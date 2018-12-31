@@ -8,6 +8,7 @@
 * `ACCOUNT` steem account ie `dlux-io`
 * `DOMAIN` Public / ie `https://token.dlux.io`
 * `BIDRATE` If elected a runner, used to determine node payouts
+* `STARTING` Hash from a recent block. Find one at https://token.dlux.io
 
 ## API: 
 ### Read: 
